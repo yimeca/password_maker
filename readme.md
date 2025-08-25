@@ -1,0 +1,1 @@
+A quick script to generate passwords
